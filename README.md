@@ -1,5 +1,7 @@
 # SHA256d Hardware Benchmark
 
+[![Zenodo DOI for all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.25640785.svg)](https://doi.org/10.5281/zenodo.25640785)
+
 How much less energy can a circuit use while returning exactly the same answer? This project compares Verilog designs that each take an independent 80-byte message, apply SHA-256 twice and return a 32-byte digest. Each result takes 195 enabled clock cycles.
 
 **The banked implementation used 53.95% less modeled core energy** in a matched 45 nm simulation. Both circuits processed the same inputs on the same technology model. The benchmark includes the original design so readers can check the comparison themselves.
@@ -59,6 +61,14 @@ python3 sim/activity.py
 
 The core processes predetermined inputs and returns every digest. It includes no search controller or network interface. The simulations do not establish commercial hardware performance, profitability or manufacturing readiness.
 
+## How to cite
+
+If you use the circuits, tests or data from version 1.0.0, please cite the archived release.
+
+> SHA256d Hardware Benchmark contributors. (2026). *SHA256d Hardware Benchmark for 80-byte Messages* (Version 1.0.0) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.25640786>
+
+[CITATION.cff](CITATION.cff) contains the citation metadata for this release. To reference the project across all versions, use [10.5281/zenodo.25640785](https://doi.org/10.5281/zenodo.25640785).
+
 ## Credit and reuse
 
-See [CITATION.cff](CITATION.cff) to cite the release. The [MIT license](LICENSE) covers the project's own materials. The [ASAP7 functional models](sim/asap7-functional.v) retain their [BSD-3-Clause notices](LICENSES/ASAP7.txt). Other tools and process libraries remain separate. [Version 1.0.0 notes](RELEASE_NOTES.md) describe the scope.
+The [MIT license](LICENSE) covers the project's own materials. The [ASAP7 functional models](sim/asap7-functional.v) retain their [BSD-3-Clause notices](LICENSES/ASAP7.txt). Other tools and process libraries remain separate. [Version 1.0.0 notes](RELEASE_NOTES.md) describe the scope.
