@@ -1,0 +1,7 @@
+platform,design,first_failure
+ASAP7,quiet+pre+regk-4-SRAM-both-24-compact,first result
+ASAP7,quiet+pre+static-4-SRAM-both-24-compact,input handshake
+ASAP7,quiet+pre+wheel+mask-16-SRAM-both-24-compact,input handshake
+ASAP7,quiet+pre+wheel+mask-8-SRAM-both-24-compact,input handshake
+Nangate45,quiet+pre+regk-4-both-lean-trim1,first result
+Nangate45,quiet+pre+static-4-both-lean-trim1,input handshake

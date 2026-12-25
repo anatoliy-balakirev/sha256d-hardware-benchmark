@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these circuits, tests or data, please cite this version."
+type: software
+title: "SHA256d Hardware Benchmark for 80-byte Messages"
+version: "1.0.0"
+authors:
+  - name: "SHA256d Hardware Benchmark contributors"
+abstract: "This benchmark compares digital circuits that compute two applications of standard SHA-256 on independent 80-byte inputs. The reference and banked designs use 195 enabled cycles per result. A matched simulation on the Nangate45 research platform estimated 11.039 and 5.083 nJ per result. The release includes Verilog source, functional tests, a 45 nm reproduction flow, two later gate netlists, comparison tables and failed cases. A closing integration study compares component changes on controlled inputs and data sampled from the two gate designs. Energy values are model estimates. No physical power measurement or production signoff is claimed. Project files use the MIT license. The included ASAP7 functional models retain their BSD-3-Clause terms."
+license: MIT
+keywords:
+  - "SHA-256"
+  - "Verilog"
+  - "digital circuits"
+  - "energy estimation"
+  - "hardware verification"

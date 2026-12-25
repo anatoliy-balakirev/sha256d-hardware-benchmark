@@ -1,0 +1,4 @@
+* text=auto eol=lf
+netlists/*.v linguist-generated=true
+sim/asap7-functional.v linguist-vendored=true
+data/*.csv text eol=lf

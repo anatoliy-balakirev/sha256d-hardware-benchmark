@@ -1,0 +1,7 @@
+leaf,messages,edges,unchanged_halves,bit_changes,low_bits,low_offset,median_bits,median_offset,high_bits,high_offset
+clknet_leaf_3__4376_,16,3072,1,36661,27,624,48,1784,71,1612
+clknet_leaf_3__4376_,163,31296,24,375486,,,,,,
+clknet_leaf_4__4376_,16,3072,0,37363,27,892,49,920,73,344
+clknet_leaf_4__4376_,163,31296,11,376846,,,,,,
+clknet_leaf_6__4376_,16,3072,0,37030,27,612,48,1860,68,2224
+clknet_leaf_6__4376_,163,31296,12,374779,,,,,,
